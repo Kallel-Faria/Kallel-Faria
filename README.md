@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá! Eu sou Kallel Faria 👋
 
-<!--
-**Kallel-Faria/Kallel-Faria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante do curso técnico em Desenvolvimento de Sistemas na ETEC de Hortolândia, atualmente cursando o segundo ano do Ensino Médio integrado ao técnico.
 
-Here are some ideas to get you started:
+Tenho interesse na área de desenvolvimento de software e estou constantemente buscando aprimorar meus conhecimentos em programação e tecnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias e ferramentas
+
+- **Linguagens:** C# e JavaScript
+- **Desenvolvimento Web:** HTML5, CSS3 e React
+- **Banco de Dados:** MySQL
+- **Ferramentas:** Visual Studio Code, Git e GitHub
+
+### Formação
+
+- ETEC de Hortolândia
+- Técnico em Desenvolvimento de Sistemas (em andamento)
+
+### Contato
+
+-Email: kallelfariaa@gmail.com
