@@ -7,18 +7,31 @@ Tenho interesse na área de desenvolvimento de software e estou constantemente b
 ### Tecnologias e ferramentas
 
 - **Linguagens:** C# e JavaScript
-- **Desenvolvimento Web:** <img
-                              align="left"
-alt="HTML"
-widith="30px"
-style="padding-right: 10px;"
-                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" />
-  <img 
-    align="left"
-alt="HTML"
-widith="30px"
-style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" />
+- **Desenvolvimento Web:**<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="React"
+    title="React" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+/>
+
 
     
 - **Banco de Dados:** MySQL
