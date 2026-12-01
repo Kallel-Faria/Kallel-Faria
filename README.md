@@ -6,11 +6,11 @@ Tenho interesse na área de desenvolvimento de software e estou constantemente b
 
 ### Tecnologias e ferramentas
 
-- **Linguagens:** 
-            <img 
+- **Linguagens:**
+- <img 
     align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
+    alt="CSharp" 
+    title="CSharp"
     width="30px" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
            <img 
@@ -49,8 +49,34 @@ Tenho interesse na área de desenvolvimento de software e estou constantemente b
 
 
     
-- **Banco de Dados:** MySQL
-- **Ferramentas:** Visual Studio Code, Git e GitHub
+- **Banco de Dados:**
+- <img
+  align="left" 
+alt="MySQL"
+    title="MySQL" 
+    width="30px" 
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" /> 
+- **Ferramentas:**
+- <img 
+align="left" 
+    alt="VScode"
+    title="VScode" 
+    width="30px" 
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+  <img 
+align="left" 
+    alt="GIT"
+    title="GIT" 
+    width="30px" 
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+  <img 
+align="left" 
+    alt="GitHub"
+    title="GitHub" 
+    width="30px" 
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+          
+          
 
 ### Formação
 
