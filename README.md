@@ -1,4 +1,4 @@
-# Olá! Eu sou Kallel Faria 👋
+# Kallel Faria Lamano Monteiro
 
 Sou estudante do curso técnico em Desenvolvimento de Sistemas na ETEC de Hortolândia, atualmente cursando o segundo ano do Ensino Médio integrado ao técnico.
 
